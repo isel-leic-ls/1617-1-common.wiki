@@ -2,11 +2,11 @@
 
 ## Create local repositories and fetch information from the common repository
 
-1. Clone the group repo, located at <https://github.com/isel-leic-ls/1516-2-LI41N-Gxx>, to a local folder (which will be your local repo)
+1. Clone the group repo, located at <https://github.com/isel-leic-ls/1617-1-LI41N-Gxx>, to a local folder (which will be your local repo)
   * `git clone ...`
 1. The previous execution will set the group repo as `origin`. 
   1. Set the common repo as `common`
-     * `git remote add common https://github.com/isel-leic-ls/1516-2-common`
+     * `git remote add common https://github.com/isel-leic-ls/1617-1-common`
 1. Get the state of the common repo
   * `git pull common master`
 1. Solve any conflict
