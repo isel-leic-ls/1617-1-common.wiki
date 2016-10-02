@@ -76,11 +76,11 @@ For phase 1, the management application must support the following commands.
 
 * `GET /templates/{tid}` - returns the details for the template `tid`, including its tasks and the checklists created from it.
 
-* `GET /checklists/closed` - returns a list with all completed chechlists.
+* `GET /checklists/closed` - returns a list with all completed checklists.
 
-* `GET /checklists/open/sorted/duedate` - returns a list with all uncompleted chechlists, ordered by decreasing completion date (if any).
+* `GET /checklists/open/sorted/duedate` - returns a list with all uncompleted checklists, ordered by decreasing completion date (if any).
 
-* `GET /checklists/open/sorted/noftasks` - returns a list with all uncompleted chechlists, ordered by decreasing number of open tasks.
+* `GET /checklists/open/sorted/noftasks` - returns a list with all uncompleted checklists, ordered by decreasing number of open tasks.
 
 
 ## Non-functional requirements
