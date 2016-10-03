@@ -78,7 +78,7 @@ For phase 1, the management application must support the following commands.
 
 * `GET /checklists/closed` - returns a list with all completed checklists.
 
-* `GET /checklists/open/sorted/duedate` - returns a list with all uncompleted checklists, ordered by decreasing completion date (if any).
+* `GET /checklists/open/sorted/duedate` - returns a list with all uncompleted checklists, ordered by increasing completion date (if any).
 
 * `GET /checklists/open/sorted/noftasks` - returns a list with all uncompleted checklists, ordered by decreasing number of open tasks.
 
@@ -92,4 +92,4 @@ The following non-functional requirements will be highly valued.
 
 ## Delivery date
 
-The project must be delivery until April 22 (end of week 5), via the creation of a 0.1.0 tag on the GitHub repository. 
+The project must be delivery until October 22 (end of week 5), via the creation of a 0.1.0 tag on the GitHub repository. 
