@@ -55,6 +55,12 @@ For phase 1, the management application must support the following commands.
     * `description` - the description.
     * `dueDate` - an optional due date for the task completion.
 
+  Returns the task unique identifier
+
+* `POST /checklists/{cid}/tasks/{lid}` - changes the state of the task identified by `lid`, belonging to the checklist identified by `cid`, given the following parameters
+    * `isClosed` - `true` or `false` 
+
+
 * `GET /checklists/{cid}` - returns the detailed information for the checklist identified by `cid`, including its tasks and the template from which it was created (if any).
 
 * `POST /templates` - creates a new template, given the following parameters
