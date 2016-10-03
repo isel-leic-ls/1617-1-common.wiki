@@ -78,7 +78,7 @@ For phase 1, the management application must support the following commands.
     * `description` - an optional checklist description. If absent, the checklist will have the template's description.
     * `dueDate` - an optional due date for the task completion. 
 
-* `GET /templates` - returns a list with all the checklists
+* `GET /templates` - returns a list with all the templates.
 
 * `GET /templates/{tid}` - returns the details for the template `tid`, including its tasks and the checklists created from it.
 
