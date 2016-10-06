@@ -76,7 +76,7 @@ For phase 1, the management application must support the following commands.
 * `POST /templates/{tid}/create` - creates a new checklist with the tasks of the template `tid`, given the following parameters
     * `name` - an optional checklist name. If absent, the checklist will have the template's name.
     * `description` - an optional checklist description. If absent, the checklist will have the template's description.
-    * `dueDate` - an optional due date for the task completion. 
+    * `dueDate` - an optional due date for the checklist completion. 
 
 * `GET /templates` - returns a list with all the templates.
 
