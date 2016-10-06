@@ -53,7 +53,7 @@ For phase 1, the management application must support the following commands.
 * `POST /checklists/{cid}/tasks` - submits a new task for the checklist `cid`, given the following parameters    
     * `name` - the task's short name.
     * `description` - the description.
-    * `dueDate` - an optional due date for the task completion.
+    * `dueDate` - an optional due date for the checklist completion.
 
   Returns the task unique identifier
 
