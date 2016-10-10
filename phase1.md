@@ -69,7 +69,7 @@ For phase 1, the management application must support the following commands.
 
   This command returns the template unique identifier.  
 
-* `POST /templates/{tid}/tasks` - submits a new task for the format of the template `cid`, given the following parameters    
+* `POST /templates/{tid}/tasks` - submits a new task for the format of the template `tid`, given the following parameters    
     * `name` - the task's short name.
     * `description` - the description.    
 
