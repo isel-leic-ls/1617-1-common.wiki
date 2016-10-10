@@ -8,9 +8,9 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 2
 
@@ -18,9 +18,9 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 3
 
@@ -28,9 +28,9 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 4
 
@@ -38,9 +38,9 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 5
 
@@ -48,9 +48,9 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 6
 
@@ -58,9 +58,9 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 7
 
@@ -68,9 +68,9 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 8
 
@@ -78,9 +78,9 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 9
 
@@ -88,9 +88,9 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 10
 
@@ -98,9 +98,9 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 11
 
@@ -108,9 +108,9 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 12
 
@@ -118,9 +118,9 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 13
 
@@ -128,9 +128,9 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 14
 
@@ -138,9 +138,9 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 15
 
@@ -148,6 +148,6 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicional ligação.
+* Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicional ligação.
+* Exemplo de código com utilização de transacções: adicionar ligação.
