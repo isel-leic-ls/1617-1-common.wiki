@@ -12,3 +12,7 @@
 [Phase 0](phase0)
 
 [Phase 1](phase1)
+
+# Documentação dos grupos #
+
+[Documentação dos grupos](groupdocs)
