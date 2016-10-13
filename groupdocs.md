@@ -147,7 +147,7 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo conceptual (modelo entidade-associação): adicionar ligação.
 <a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/docs/groupDocs.html#doc1">Click here</a>
 * Modelo físico (SQL): adicionar ligação.
-<a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/docs/groupDocs.html#doc2">Click here</a>
+<a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/blob/master/docs/phase1.sql">Click here</a>
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 <a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/docs/groupDocs.html#doc3">Click here</a>
 * Código para o encaminhamento de comandos: adicionar ligação.
