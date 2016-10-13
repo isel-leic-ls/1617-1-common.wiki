@@ -74,7 +74,7 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 
 ## Grupo 8
 
-* Modelo conceptual (modelo entidade-associação): adicionar ligação.
+* Modelo conceptual (modelo entidade-associação):https://github.com/isel-leic-ls/1617-1-LI41N-G8/blob/master/src/main/java/pt/isel/ls/SQL/ModeloEA.jpg
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
