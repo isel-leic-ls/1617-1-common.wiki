@@ -155,6 +155,6 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Teste para o encaminhamento de comandos: adicionar ligação.
 <a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/docs/groupDocs.html#doc5">Click here</a>
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-<a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/docs/groupDocs.html#doc6">Click here</a>
+<a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/blob/master/src/main/java/pt/isel/ls/Commands/CMD_GetCheckLstDetail.java">Click here</a>
 * Exemplo de código com utilização de transacções: adicionar ligação.
 <a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/docs/groupDocs.html#doc7">Click here</a>
