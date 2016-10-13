@@ -145,9 +145,16 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 ## Grupo 15
 
 * Modelo conceptual (modelo entidade-associação): adicionar ligação.
+<a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/docs/groupDocs.html#doc1">Click here</a>
 * Modelo físico (SQL): adicionar ligação.
+<a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/docs/groupDocs.html#doc2">Click here</a>
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
+<a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/docs/groupDocs.html#doc3">Click here</a>
 * Código para o encaminhamento de comandos: adicionar ligação.
+<a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/docs/groupDocs.html#doc4">Click here</a>
 * Teste para o encaminhamento de comandos: adicionar ligação.
+<a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/docs/groupDocs.html#doc5">Click here</a>
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
+<a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/docs/groupDocs.html#doc6">Click here</a>
 * Exemplo de código com utilização de transacções: adicionar ligação.
+<a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/docs/groupDocs.html#doc7">Click here</a>
