@@ -4,7 +4,7 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 
 ## Grupo 1
 
-* Modelo conceptual (modelo entidade-associação): adicionar ligação.
+* [Modelo conceptual (modelo entidade-associação): adicionar ligação.] (https://drive.google.com/file/d/0Bzrq4sYKMKqUYnVLTDhvT09xeXM/view)
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
