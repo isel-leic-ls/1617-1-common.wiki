@@ -105,7 +105,7 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 ## Grupo 11
 
 * Modelo conceptual (modelo entidade-associação): [[https://github.com/isel-leic-ls/1617-1-LI41N-G11/wiki/Diagrama-EA]]
-* Modelo físico (SQL): adicionar ligação.
+* Modelo físico (SQL): [[https://github.com/isel-leic-ls/1617-1-LI41N-G11/wiki/Modelo-Fisico-(SQL)]]
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
 * Teste para o encaminhamento de comandos: adicionar ligação.
