@@ -14,8 +14,8 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 
 ## Grupo 2
 
-* Modelo conceptual (modelo entidade-associação): adicionar ligação.
-* Modelo físico (SQL): adicionar ligação.
+* Modelo conceptual (modelo entidade-associação): https://github.com/isel-leic-ls/1617-1-LI41N-G2/blob/master/EA.png
+* Modelo físico (SQL): https://github.com/isel-leic-ls/1617-1-LI41N-G2/blob/master/Phase1.sql
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
 * Teste para o encaminhamento de comandos: adicionar ligação.
