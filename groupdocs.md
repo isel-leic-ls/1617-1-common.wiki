@@ -145,16 +145,16 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 ## Grupo 15
 
 * Modelo conceptual (modelo entidade-associação): adicionar ligação.
-<a href="!">Click here</a>
+<a href="https://github.com/isel-leic-ls/1617-1-common/wiki/groupdocs">Click here</a>
 * Modelo físico (SQL): adicionar ligação.
 <a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/blob/master/docs/phase1.sql">Click here</a>
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
-<a href="!">Click here</a>
+<a href="https://github.com/isel-leic-ls/1617-1-common/wiki/groupdocs">Click here</a>
 * Código para o encaminhamento de comandos: adicionar ligação.
-<a href="!">Click here</a>
+<a href="https://github.com/isel-leic-ls/1617-1-common/wiki/groupdocs">Click here</a>
 * Teste para o encaminhamento de comandos: adicionar ligação.
 <a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/blob/master/src/test/java/pt/isel/ls/CommandMatcherTest.java">Click here</a>
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
 <a href="https://github.com/isel-leic-ls/1617-1-LI41N-G15/blob/master/src/main/java/pt/isel/ls/Commands/CMD_GetCheckLstDetail.java">Click here</a>
 * Exemplo de código com utilização de transacções: adicionar ligação.
-<a href="!">Click here</a>
+<a href="https://github.com/isel-leic-ls/1617-1-common/wiki/groupdocs">Click here</a>
