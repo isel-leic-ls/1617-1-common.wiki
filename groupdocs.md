@@ -64,12 +64,12 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 
 ## Grupo 7
 
-* Modelo conceptual (modelo entidade-associação): adicionar ligação.
-* Modelo físico (SQL): adicionar ligação.
+* Modelo conceptual (modelo entidade-associação): https://github.com/isel-leic-ls/1617-1-LI41N-G7/blob/master/src/main/SQL/Drawing1.jpg
+* Modelo físico (SQL): https://github.com/isel-leic-ls/1617-1-LI41N-G7/blob/master/src/main/SQL/Modelo%20Fisico.sql
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
-* Código para o encaminhamento de comandos: adicionar ligação.
+* Código para o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G7/blob/master/src/main/java/pt/isel/ls/utils/Router.java
 * Teste para o encaminhamento de comandos: adicionar ligação.
-* Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
+* Código com a implementação do comando `GET /checklists/{cid}`: https://github.com/isel-leic-ls/1617-1-LI41N-G7/blob/master/src/main/java/pt/isel/ls/comands/GetChecklistsCid.java
 * Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 8
