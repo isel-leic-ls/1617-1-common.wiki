@@ -5,7 +5,7 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 ## Grupo 1
 
 * [Modelo conceptual (modelo entidade-associação): adicionar ligação.] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/docs/ModeEAeRelacional.pdf)
-* Modelo físico (SQL): adicionar ligação.
+* [Modelo físico (SQL): adicionar ligação.] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/main/sql/pt/isel/ls/Create.sql) 
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
 * Teste para o encaminhamento de comandos: adicionar ligação.
