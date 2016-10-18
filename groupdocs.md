@@ -26,11 +26,11 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 
 * Modelo conceptual (modelo entidade-associação): https://github.com/isel-leic-ls/1617-1-LI41N-G3/blob/master/EA_Model.jpeg
 * Modelo físico (SQL): https://github.com/isel-leic-ls/1617-1-LI41N-G3/blob/master/Modelo_F%C3%ADsico.sql
-* Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
-* Código para o encaminhamento de comandos: adicionar ligação.
+* Descrição da forma como é realizado o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G3/blob/master/Routing.txt
+* Código para o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G3/blob/master/src/main/java/pt/isel/ls/Manager/CommandManager.java
 * Teste para o encaminhamento de comandos: adicionar ligação.
-* Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicionar ligação.
+* Código com a implementação do comando `GET /checklists/{cid}: https://github.com/isel-leic-ls/1617-1-LI41N-G3/blob/master/src/main/java/pt/isel/ls/Commands/GetCheckListByID.java
+* Exemplo de código com utilização de transacções: https://github.com/isel-leic-ls/1617-1-LI41N-G3/blob/master/src/main/java/pt/isel/ls/Commands/PostTemplateInstance.java
 
 ## Grupo 4
 
