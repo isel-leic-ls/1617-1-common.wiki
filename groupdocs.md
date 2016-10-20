@@ -148,7 +148,7 @@ https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/src/main/java/pt/ise
 
 ## Grupo 15
 
-* Modelo conceptual (modelo entidade-associação): adicionar ligação.
+* Modelo conceptual (modelo entidade-associação): adicionar ligação. [HERE](https://raw.githubusercontent.com/isel-leic-ls/1617-1-LI41N-G15/master/docs/UML_v01.png)
 * Modelo físico (SQL): adicionar ligação.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
