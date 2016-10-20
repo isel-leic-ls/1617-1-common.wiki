@@ -148,10 +148,10 @@ https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/src/main/java/pt/ise
 
 ## Grupo 15
 
-* Modelo conceptual (modelo entidade-associação): adicionar ligação. [HERE](https://raw.githubusercontent.com/isel-leic-ls/1617-1-LI41N-G15/master/docs/UML_v01.png)
-* Modelo físico (SQL): adicionar ligação.
+* Modelo conceptual (modelo entidade-associação): adicionar ligação. [HERE](https://github.com/isel-leic-ls/1617-1-LI41N-G15/blob/master/docs/UML_v01.png)
+* Modelo físico (SQL): adicionar ligação. [HERE](https://github.com/isel-leic-ls/1617-1-LI41N-G15/blob/master/docs/phase1.sql)
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
-* Código para o encaminhamento de comandos: adicionar ligação.
+* Código para o encaminhamento de comandos: adicionar ligação.[HERE](https://github.com/isel-leic-ls/1617-1-LI41N-G15/blob/master/src/main/java/pt/isel/ls/Helpers/CommandMatcher.java)
 * Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
 * Exemplo de código com utilização de transacções: adicionar ligação.
