@@ -45,7 +45,7 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 ## Grupo 5
 
 * Modelo conceptual (modelo entidade-associação): [link](https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/CheckList.png)
-* Modelo físico (SQL): [link](https://github.com/isel-leic-ls/1617-1-LI41N-G5/tree/master/src/main/java/pt/isel/ls/SQL)
+* Modelo físico (SQL): [link](https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/src/main/java/pt/isel/ls/SQL/CREATE%20TABLES.sql)
 * Descrição da forma como é realizado o encaminhamento de comandos: [link](https://github.com/isel-leic-ls/1617-1-LI41N-G5/wiki)
 * Código para o encaminhamento de comandos: [CommandTree](https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/src/main/java/pt/isel/ls/application/dataStructure/CommandTree.java), [Router](https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/src/main/java/pt/isel/ls/application/Router.java), [Request](https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/src/main/java/pt/isel/ls/application/Request.java)
 * Teste para o encaminhamento de comandos: adicionar ligação.
