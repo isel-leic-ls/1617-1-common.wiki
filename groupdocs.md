@@ -77,7 +77,7 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo conceptual (modelo entidade-associação): adicionar ligação.
 * Modelo físico (SQL): https://github.com/isel-leic-ls/1617-1-LI41N-G8/tree/master/src/main/java/pt/isel/ls/SQL
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
-* Código para o encaminhamento de comandos: adicionar ligação.
+* Código para o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G8/blob/master/src/main/java/pt/isel/ls/TreeBase/Tree.java
 * Teste para o encaminhamento de comandos: adicionar ligação.
 * Código com a implementação do comando `GET /checklists/{cid}`: https://github.com/isel-leic-ls/1617-1-LI41N-G8/blob/master/src/main/java/pt/isel/ls/Comands/Get_checklists_cid.java
 * Exemplo de código com utilização de transacções: adicionar ligação.
