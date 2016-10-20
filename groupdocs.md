@@ -44,16 +44,12 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 
 ## Grupo 5
 
-* Modelo conceptual (modelo entidade-associação): https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/CheckList.png
-* Modelo físico (SQL): https://github.com/isel-leic-ls/1617-1-LI41N-G5/tree/master/src/main/java/pt/isel/ls/SQL
-* Descrição da forma como é realizado o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G5/wiki
-* Código para o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/src/main/java/pt/isel/ls/application/dataStructure/CommandTree.java
-
-https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/src/main/java/pt/isel/ls/application/Router.java
-
-https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/src/main/java/pt/isel/ls/application/Request.java
+* Modelo conceptual (modelo entidade-associação): [link](https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/CheckList.png)
+* Modelo físico (SQL): [link](https://github.com/isel-leic-ls/1617-1-LI41N-G5/tree/master/src/main/java/pt/isel/ls/SQL)
+* Descrição da forma como é realizado o encaminhamento de comandos: [link](https://github.com/isel-leic-ls/1617-1-LI41N-G5/wiki)
+* Código para o encaminhamento de comandos: [CommandTree](https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/src/main/java/pt/isel/ls/application/dataStructure/CommandTree.java), [Router](https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/src/main/java/pt/isel/ls/application/Router.java), [Request](https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/src/main/java/pt/isel/ls/application/Request.java)
 * Teste para o encaminhamento de comandos: adicionar ligação.
-* Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
+* Código com a implementação do comando `GET /checklists/{cid}`: [link](https://github.com/isel-leic-ls/1617-1-LI41N-G5/blob/master/src/main/java/pt/isel/ls/application/methods/GET/GetChecklistsCid.java)
 * Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 6
