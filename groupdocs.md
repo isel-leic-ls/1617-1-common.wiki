@@ -106,11 +106,12 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 
 * Modelo conceptual (modelo entidade-associação): https://github.com/isel-leic-ls/1617-1-LI41N-G11/blob/master/src/main/sql/DiagramaEA_LS_Current.svg
 * Modelo físico (SQL): https://github.com/isel-leic-ls/1617-1-LI41N-G11/blob/master/src/main/sql/CreateTables_Current.sql
-* Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
-* Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicionar ligação.
-* Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicionar ligação.
+* Descrição da forma como é realizado o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G11/wiki/Encaminhamento-de-comandos
+* Código para o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G11/blob/master/src/main/java/pt/isel/ls/Router.java
+* Teste para o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G11/blob/master/src/test/java/pt/isel/ls/tests.java
+* Código com a implementação do comando `GET /checklists/{cid}`: https://github.com/isel-leic-ls/1617-1-LI41N-G11/blob/master/src/main/java/pt/isel/ls/commands/GetChecklistsCid.java
+* Exemplo de código com utilização de transacções: https://github.com/isel-leic-ls/1617-1-LI41N-G11/blob/master/src/main/java/pt/isel/ls/commands/PostChecklists.java
+
 
 ## Grupo 12
 
