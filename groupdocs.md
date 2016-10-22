@@ -6,7 +6,7 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 
 * [Modelo conceptual (modelo entidade-associação): adicionar ligação.] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/docs/ModeEAeRelacional.pdf)
 * [Modelo físico (SQL): adicionar ligação.] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/main/sql/pt/isel/ls/Create.sql) 
-* Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
+* [Descrição da forma como é realizado o encaminhamento de comandos] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/docs/Encaminhamento)
 * [Código para o encaminhamento de comandos: adicionar ligação.] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/main/java/pt/isel/ls/CommandRouter.java)
 * Teste para o encaminhamento de comandos: adicionar ligação.
 * [Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/main/java/pt/isel/ls/commands/get/GetChecklistById.java)
