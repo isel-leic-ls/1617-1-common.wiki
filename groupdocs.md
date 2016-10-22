@@ -11,6 +11,7 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * [Teste para o encaminhamento de comandos] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/test/java/pt/isel/ls/CommandRouter_Test.java)
 * [Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/main/java/pt/isel/ls/commands/get/GetChecklistById.java)
 * Exemplo de código com utilização de transacções
+
 ## Grupo 2
 
 * Modelo conceptual (modelo entidade-associação): https://github.com/isel-leic-ls/1617-1-LI41N-G2/blob/master/EA.png
