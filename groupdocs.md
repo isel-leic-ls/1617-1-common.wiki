@@ -88,7 +88,7 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Modelo físico (SQL): https://github.com/isel-leic-ls/1617-1-LI41N-G9/tree/master/src/main/sql
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G9/blob/master/src/main/java/pt/isel/ls/CmdTree.java
-* Teste para o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G9/blob/92fe64d203ac449c6f8a8f10377d4e3b501db291/src/test/java/pt/isel/ls/TestRouting.java
+* Teste para o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G9/blob/master/src/test/java/pt/isel/ls/TestRouting.java
 * Código com a implementação do comando `GET /checklists/{cid}`: https://github.com/isel-leic-ls/1617-1-LI41N-G9/blob/master/src/main/java/pt/isel/ls/Commands/GetChecklistIdCmd.java
 * Exemplo de código com utilização de transacções: adicionar ligação.
 
