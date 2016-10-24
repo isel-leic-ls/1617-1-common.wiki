@@ -27,7 +27,7 @@ An example is
 accept:text/plain|accept-language:en-gb
 ~~~
 
-### Multiple visualisation formats ###
+### Multiple representation formats ###
 
 All the `GET` method commands must support the `accept` header, defining the format for the outputted representation:
 
@@ -41,6 +41,76 @@ If the `accept` header is absent, then the `text/html` format should be used.
 
 The `GET` methods must also support the `file-name` header, defining the file system location for the outputted representation.
 If this header is absent, then the representation is written into the standard output.
+
+#### JSON format ####
+
+The JSON format representations must follow the following format
+
+Checklists sequence
+
+```
+  {
+    "class": ["checklist", "collection"],
+    "properties":{
+      "count": 2
+    },
+    "entities": [
+      {
+        "class": ["checklist"],
+        "properties": {
+          "name": "LS phase2",
+          "description": "complete LS phase 2",
+          "isClosed": false,
+          "dueDate": "2016-11-12T23:59:59Z"
+        },
+      },
+      {
+        "class": ["checklist"],
+        "properties": {
+          "name": "LS phase3",
+          "description": "complete LS phase 3",
+          "isClosed": false,
+          "dueDate": "2016-12-10T23:59:59Z"
+        }
+      }    
+    ]  
+  }
+```
+
+Checklist details
+
+```
+  {
+    "class": ["checklist"],
+    "properties":{
+      "name": "LS phase2",
+      "description": "complete LS phase 2",
+      "isClosed": false,
+      "dueDate": "2016-11-12T23:59:59Z"
+    },
+    "entities": [
+      {
+        "class": ["task"],
+        "properties": {
+          "name": "Test on a fresh clone",
+          "description": "Clone candidate commit and do gradle build",
+          "isClosed": false
+        }
+      },
+      {
+        "class": ["task"],
+        "properties": {
+          "name": "Create tag 0.2.0",
+          "description": "Create and push the 0.2.0 into the repo",
+          "isClosed": false,
+          "dueDate": "2016-11-12T23:59:59Z"
+        },
+      }         
+    ]  
+  }
+```
+
+The remaining JSON representations must be consistent with these representations.
 
 ### Interactive operation ###
 
@@ -75,16 +145,18 @@ The application should support the following additional commands
 
 ### Build automation and database configuration ###
 
-Change the build definition (`build.grade`) so that 
-* Upon a successful build task completion the database used for tests is created and initialised on the current machine.
-* There is a task `initDb` that initialises that creates and initializes the database used by the application.
+Add the `initDb` task to the build definition. This task creates and initializes the database used by the application on the current machine.
 
-Both the application, tests and build definition should obtain the database connection properties from environment variables:
+Change the build definition so that the database used for tests is created and initialised on the current machine before the tests are executed.
 
-* LS_DBCONN_APP_SQLSRV
-* LS_DBCONN_TEST_SQLSRV
-* LS_DBCONN_APP_PSQL
-* LS_DBCONN_TEST_PSQL
+Both the application, tests and build definition should obtain the current machine database connection properties from the following environment variables:
+
+* `LS_DBCONN_APP_SQLSRV` - properties for the application database - SQL Server.
+* `LS_DBCONN_TEST_SQLSRV` - properties for the test database - SQL Server.
+* `LS_DBCONN_APP_PSQL` - properties for the application database - PostgresSQL.
+* `LS_DBCONN_TEST_PSQL` - properties for the test database - PostgresSQL.
+
+The properties are represented as a sequence of name value pairs (`name=pair`) separated by ';'. E.g. `Server=myServerAddress;Database=myDataBase;user=myUsername;Password=myPassword;`
 
 ## Delivery date ##
 
