@@ -136,12 +136,12 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 ## Grupo 14
 
 * Modelo conceptual (modelo entidade-associação): adicionar ligação.
-* Modelo físico (SQL): adicionar ligação.
+* Modelo físico (SQL): https://github.com/isel-leic-ls/1617-1-LI41N-G14/blob/master/src/main/sql/createtablesLS.sql.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
-* Código para o encaminhamento de comandos: adicionar ligação.
-* Teste para o encaminhamento de comandos: adicionar ligação.
-* Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
-* Exemplo de código com utilização de transacções: adicionar ligação.
+* Código para o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G14/blob/master/src/main/java/pt/isel/ls/main/Routing.java.
+* Teste para o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G14/blob/master/src/test/java/pt/isel/ls/CommandContainerTests.java.
+* Código com a implementação do comando `GET /checklists/{cid}`: https://github.com/isel-leic-ls/1617-1-LI41N-G14/blob/master/src/main/java/pt/isel/ls/commands/get/checklists/GetChecklistsCid.java.
+* Exemplo de código com utilização de transacções: https://github.com/isel-leic-ls/1617-1-LI41N-G14/blob/master/src/main/java/pt/isel/ls/commands/post/templates/tid/PostTemplatesTidCreate.java.
 
 ## Grupo 15
 
