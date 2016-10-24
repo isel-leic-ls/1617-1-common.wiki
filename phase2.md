@@ -65,7 +65,7 @@ The application should support the following additional commands
 * `POST /checklists/{cid}/tags` - associate a tag to the `cid` checklist, given the following parameters
     * `gid`- the tag unique identifier.
 
-* `DELETE /checklists/{cid}/tags/{gid} - deletes the association between the `cid` checklist and the `gid` tag. 
+* `DELETE /checklists/{cid}/tags/{gid}` - deletes the association between the `cid` checklist and the `gid` tag. 
 
 ### Additional commands ###
 
