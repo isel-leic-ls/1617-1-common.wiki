@@ -156,7 +156,7 @@ Both the application, tests and build definition should obtain the current machi
 * `LS_DBCONN_APP_PSQL` - properties for the application database - PostgresSQL.
 * `LS_DBCONN_TEST_PSQL` - properties for the test database - PostgresSQL.
 
-The properties are represented as a sequence of name value pairs (`name=pair`) separated by ';'. E.g. `Server=myServerAddress;Database=myDataBase;user=myUsername;Password=myPassword;`
+The properties are represented as a sequence of name value pairs (`name=pair`) separated by ';'. E.g. `server=myServerAddress;database=myDataBase;user=myUsername;password=myPassword;`
 
 ## Delivery date ##
 
