@@ -4,13 +4,13 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 
 ## Grupo 1
 
-* [Modelo conceptual (modelo entidade-associação)] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/docs/ModeEAeRelacional.pdf)
-* [Modelo físico (SQL)] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/main/sql/pt/isel/ls/Create.sql) 
-* [Descrição da forma como é realizado o encaminhamento de comandos] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/docs/Encaminhamento)
-* [Código para o encaminhamento de comandos] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/main/java/pt/isel/ls/CommandRouter.java)
-* [Teste para o encaminhamento de comandos] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/test/java/pt/isel/ls/CommandRouter_Test.java)
-* [Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/main/java/pt/isel/ls/commands/get/GetChecklistById.java)
-* [Exemplo de código com utilização de transacções] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/main/java/pt/isel/ls/commands/post/PostCheckListTask.java)
+* Modelo conceptual (modelo entidade-associação) [link] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/docs/ModeEAeRelacional.pdf)
+* Modelo físico (SQL) [link] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/main/sql/pt/isel/ls/Create.sql) 
+* Descrição da forma como é realizado o encaminhamento de comandos [link] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/docs/Encaminhamento)
+* Código para o encaminhamento de comandos [link] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/main/java/pt/isel/ls/CommandRouter.java)
+* Teste para o encaminhamento de comandos [link] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/test/java/pt/isel/ls/CommandRouter_Test.java)
+* Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação. [link] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/main/java/pt/isel/ls/commands/get/GetChecklistById.java)
+* Exemplo de código com utilização de transacções [link] (https://github.com/isel-leic-ls/1617-1-LI41N-G1/blob/master/src/main/java/pt/isel/ls/commands/post/PostCheckListTask.java)
 
 ## Grupo 2
 
