@@ -70,7 +70,7 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Código para o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G7/blob/master/src/main/java/pt/isel/ls/utils/Router.java
 * Teste para o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G7/blob/master/src/test/java/pt/isel/ls/utils/RouterTests.java
 * Código com a implementação do comando `GET /checklists/{cid}`: https://github.com/isel-leic-ls/1617-1-LI41N-G7/blob/master/src/main/java/pt/isel/ls/comands/GetChecklistsCid.java
-* Exemplo de código com utilização de transacções: adicionar ligação.
+* Exemplo de código com utilização de transacções: https://github.com/isel-leic-ls/1617-1-LI41N-G7/blob/master/src/main/java/pt/isel/ls/datasource/SqlOperations.java
 
 ## Grupo 8
 
