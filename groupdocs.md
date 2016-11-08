@@ -115,12 +115,12 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 
 ## Grupo 12
 
-* Modelo conceptual (modelo entidade-associação): adicionar ligação.
-* Modelo físico (SQL): adicionar ligação.
+* Modelo conceptual (modelo entidade-associação): [link] (https://github.com/isel-leic-ls/1617-1-LI41N-G12/blob/phase1/src/main/SQL/Modelo%20EA.png)
+* Modelo físico (SQL): [link] (https://github.com/isel-leic-ls/1617-1-LI41N-G12/blob/phase1/src/main/SQL/ModeloFisico.SQL)
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
-* Código para o encaminhamento de comandos: adicionar ligação.
+* Código para o encaminhamento de comandos: [link] (https://github.com/isel-leic-ls/1617-1-LI41N-G12/blob/phase1/src/main/java/pt/isel/ls/API/API.java)
 * Teste para o encaminhamento de comandos: adicionar ligação.
-* Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
+* Código com a implementação do comando `GET /checklists/{cid}`: 
 * Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 13
@@ -130,7 +130,7 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: adicionar ligação.
 * Teste para o encaminhamento de comandos: adicionar ligação.
-* Código com a implementação do comando `GET /checklists/{cid}`: adicionar ligação.
+* Código com a implementação do comando `GET /checklists/{cid}`: [link] (https://github.com/isel-leic-ls/1617-1-LI41N-G12/blob/phase1/src/main/java/pt/isel/ls/API/Actions/GetChecklistsById.java)
 * Exemplo de código com utilização de transacções: adicionar ligação.
 
 ## Grupo 14
