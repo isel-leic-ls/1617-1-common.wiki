@@ -15,6 +15,8 @@
 
 [Phase 2](phase2)
 
+[Demonstration](demo)
+
 # Documentação dos grupos #
 
 [Documentação dos grupos](groupdocs)
