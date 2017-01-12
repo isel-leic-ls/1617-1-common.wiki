@@ -9,6 +9,8 @@
 
 [Turnos para a avaliação](turnos)
 
+[Calendário de discussões](discussoes)
+
 # Enunciados #
 
 [Phase 0](phase0)
