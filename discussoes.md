@@ -16,7 +16,7 @@ Colocar número de grupo
 
 ## 2ª-feira, dia 23 ##
 
-* 15:30-17:00 - disponível, colocar número de grupo
+* 15:30-17:00 - Grupo 7
 * 17:00-18:30 - grupo 9
 * 18:30-20:00 - disponível, colocar número de grupo
 
