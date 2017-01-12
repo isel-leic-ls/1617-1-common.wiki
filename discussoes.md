@@ -23,7 +23,7 @@ Colocar número de grupo
 ## 5ª-feira, dia 26 ##
 
 * 15:30-17:00 - disponível, colocar número de grupo
-* 17:00-18:30 - disponível, colocar número de grupo
+* 17:00-18:30 - grupo 11
 * 18:30-20:00 - disponível, colocar número de grupo
 
 ## 2ª-feira, dia 30 ##
