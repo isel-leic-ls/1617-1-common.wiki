@@ -6,7 +6,7 @@ Colocar número de grupo
 
 * 15:30-17:00 - Grupo 5
 * 17:00-18:30 - Grupo 15
-* 18:30-20:00 - disponível, colocar número de grupo
+* 18:30-20:00 - Grupo 7
 
 ## 5ª-feira, dia 19 ##
 
