@@ -135,7 +135,7 @@ Editar com ligações (_links_) para a documentação de cada grupo.
 
 ## Grupo 14
 
-* Modelo conceptual (modelo entidade-associação): adicionar ligação.
+* Modelo conceptual (modelo entidade-associação): https://github.com/isel-leic-ls/1617-1-LI41N-G14/blob/master/LS%20EA.pdf.
 * Modelo físico (SQL): https://github.com/isel-leic-ls/1617-1-LI41N-G14/blob/master/src/main/sql/createtablesLS.sql.
 * Descrição da forma como é realizado o encaminhamento de comandos: adicionar ligação.
 * Código para o encaminhamento de comandos: https://github.com/isel-leic-ls/1617-1-LI41N-G14/blob/master/src/main/java/pt/isel/ls/main/Routing.java.
